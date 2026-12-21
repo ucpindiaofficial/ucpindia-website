@@ -53,6 +53,8 @@ nav a.join.active { background: var(--accent-dark); color: #fff; }
 .btn:hover, button:hover { background: var(--accent-dark); }
 .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
 .btn-outline:hover { background: var(--accent); color: #fff; }
+.hero .btn-outline { border-color: rgba(255,255,255,.85); color: #fff; }
+.hero .btn-outline:hover { background: #fff; color: var(--indigo); }
 .card button { margin-top: 18px; }
 
 /* CONTENT */

@@ -196,7 +196,7 @@
       var map = { s:'state', d:'district', t:'taluka', v:'place' };
       for (var k in map) { var val = q.get(k); if (val && f[map[k]]) { f[map[k]].value = val; } }
       // When the Google Sheet store is configured, save there (falls back to email on error)
-      var API = '';
+      var API = 'https://script.google.com/macros/s/AKfycby5XaXmnMhwGENHoJNI5qXh29KU7s3Ovgs4CDShMLCwSPpR_6IJn29QCwDGEHxJC7lS/exec';
       if (API) f.addEventListener('submit', function(ev){
         ev.preventDefault();
         var btn = f.querySelector('button[type=submit]'); btn.disabled = true;

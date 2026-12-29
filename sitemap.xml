@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ucpindia.org/about.html</loc></url>
+  <url><loc>https://ucpindia.org/concept.html</loc></url>
   <url><loc>https://ucpindia.org/contact.html</loc></url>
   <url><loc>https://ucpindia.org/donate.html</loc></url>
   <url><loc>https://ucpindia.org/events.html</loc></url>
   <url><loc>https://ucpindia.org/faq.html</loc></url>
   <url><loc>https://ucpindia.org/ideas.html</loc></url>
+  <url><loc>https://ucpindia.org/improve.html</loc></url>
   <url><loc>https://ucpindia.org/index.html</loc></url>
+  <url><loc>https://ucpindia.org/issues.html</loc></url>
   <url><loc>https://ucpindia.org/join.html</loc></url>
   <url><loc>https://ucpindia.org/leadership.html</loc></url>
   <url><loc>https://ucpindia.org/manifesto.html</loc></url>
@@ -21,12 +24,15 @@
   <url><loc>https://ucpindia.org/vision.html</loc></url>
   <url><loc>https://ucpindia.org/volunteer.html</loc></url>
   <url><loc>https://ucpindia.org/hi/about.html</loc></url>
+  <url><loc>https://ucpindia.org/hi/concept.html</loc></url>
   <url><loc>https://ucpindia.org/hi/contact.html</loc></url>
   <url><loc>https://ucpindia.org/hi/donate.html</loc></url>
   <url><loc>https://ucpindia.org/hi/events.html</loc></url>
   <url><loc>https://ucpindia.org/hi/faq.html</loc></url>
   <url><loc>https://ucpindia.org/hi/ideas.html</loc></url>
+  <url><loc>https://ucpindia.org/hi/improve.html</loc></url>
   <url><loc>https://ucpindia.org/hi/index.html</loc></url>
+  <url><loc>https://ucpindia.org/hi/issues.html</loc></url>
   <url><loc>https://ucpindia.org/hi/join.html</loc></url>
   <url><loc>https://ucpindia.org/hi/leadership.html</loc></url>
   <url><loc>https://ucpindia.org/hi/manifesto.html</loc></url>
@@ -707,12 +713,15 @@
   <url><loc>https://ucpindia.org/kar/vijayapura/vijayapura/yakkundi/index.html</loc></url>
   <url><loc>https://ucpindia.org/kar/vijayapura/vijayapura/yatnal/index.html</loc></url>
   <url><loc>https://ucpindia.org/kn/about.html</loc></url>
+  <url><loc>https://ucpindia.org/kn/concept.html</loc></url>
   <url><loc>https://ucpindia.org/kn/contact.html</loc></url>
   <url><loc>https://ucpindia.org/kn/donate.html</loc></url>
   <url><loc>https://ucpindia.org/kn/events.html</loc></url>
   <url><loc>https://ucpindia.org/kn/faq.html</loc></url>
   <url><loc>https://ucpindia.org/kn/ideas.html</loc></url>
+  <url><loc>https://ucpindia.org/kn/improve.html</loc></url>
   <url><loc>https://ucpindia.org/kn/index.html</loc></url>
+  <url><loc>https://ucpindia.org/kn/issues.html</loc></url>
   <url><loc>https://ucpindia.org/kn/join.html</loc></url>
   <url><loc>https://ucpindia.org/kn/leadership.html</loc></url>
   <url><loc>https://ucpindia.org/kn/manifesto.html</loc></url>
